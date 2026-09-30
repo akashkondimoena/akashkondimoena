@@ -19,6 +19,7 @@ I enjoy building intelligent, scalable, and business-driven AI solutions while c
 
 ## 🌐 Socials:
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash-kondimoena-6340132b1/)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akashkondimoena@gmail.com)
 
 **Location:** Chicago, IL, USA
