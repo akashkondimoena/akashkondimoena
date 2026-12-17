@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,55:0A1628,100:713F12&height=250&section=header&text=Akash%20Kondimoena&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%20%C2%B7%20%20LLMs%20%C2%B7%20RAG%20%C2%B7%20ML%20Systems&descSize=20&descAlignY=56&descColor=FDE68A" alt="Akash Kondimoena — AI/ML Engineer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A1628&height=250&section=header&text=Akash%20Kondimoena&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=AI%2FML%20Engineer%20%20%C2%B7%20%20LLMs%20%C2%B7%20RAG%20%C2%B7%20ML%20Systems&descSize=20&descAlignY=56&descColor=FDE68A" alt="Akash Kondimoena — AI/ML Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -155,7 +155,6 @@ A healthcare knowledge assistant that combines RAG with LLMs to retrieve relevan
   <img height="165" src="https://streak-stats.demolab.com?user=akashkondimoena&hide_border=true&background=0A1628&ring=FACC15&fire=F97316&currStreakLabel=FACC15&currStreakNum=E2E8F0&sideNums=E2E8F0&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub streak" />
 </p>
 
-
 ---
 
 ## Connect
@@ -170,5 +169,5 @@ A healthcare knowledge assistant that combines RAG with LLMs to retrieve relevan
 <p align="center"><em>Building ML and LLM systems that ship — and hold up in production.</em></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:713F12,55:0A1628,100:050B18&height=120&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A1628&height=120&section=footer" alt="" width="100%" />
 </p>
