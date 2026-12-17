@@ -1,213 +1,150 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=890&text=Hello!%20I'm%20Akash%20Kondimoena" alt="Hello! I'm Akash Kondimoena" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1628,55:0F3B4D,100:14B8A6&height=250&section=header&text=Akash%20Kondimoena&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%20%C2%B7%20%20LLMs%20%C2%B7%20RAG%20%C2%B7%20ML%20Systems&descSize=20&descAlignY=56&descColor=CCFBF1" alt="Akash Kondimoena — AI/ML Engineer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=56d4dd&center=true&vCenter=true&width=820&height=44&lines=AI%2FML%20Engineer%20%40%20Optum;Generative%20AI%20%7C%20LLMs%20%7C%20RAG;Machine%20Learning%20%7C%20MLOps;Enterprise%20AI%20Solutions" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0F766E&center=true&vCenter=true&width=760&height=40&lines=Building+LLM+%26+RAG+applications;Shipping+ML+systems+to+production;Healthcare+%C2%B7+E-commerce+%C2%B7+Banking+AI;AWS+Certified+Machine+Learning+Engineer" alt="Building LLM and RAG applications; shipping ML systems to production" />
 </p>
 
-# 💫 About Me:
+<p align="center">
+  <a href="https://www.linkedin.com/in/akash-kondimoena-6340132b1/"><img src="https://img.shields.io/badge/LinkedIn-0A1628?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn" /></a>
+  <a href="mailto:akashkondimoena@gmail.com"><img src="https://img.shields.io/badge/Email-0A1628?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Chicago%2C_IL-0A1628?style=for-the-badge&logo=googlemaps&logoColor=2DD4BF" alt="Chicago, IL" />
+  <img src="https://img.shields.io/badge/AWS_ML_Engineer_Associate-0F766E?style=for-the-badge" alt="AWS Certified Machine Learning Engineer – Associate" />
+</p>
 
-I am an **AI/ML Engineer with about 5 years of experience** designing, developing, and deploying scalable Artificial Intelligence, Machine Learning, and Generative AI solutions across healthcare, e-commerce, and banking.
-
-I specialize in **Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow, and PyTorch**, with hands-on experience in supervised and unsupervised learning, deep learning, feature engineering, model training, evaluation, and end-to-end machine learning pipelines.
-
-I have extensive experience developing **NLP, Deep Learning, and Generative AI applications** using Large Language Models (LLMs), Transformers, Retrieval-Augmented Generation (RAG), LangChain, Hugging Face, embeddings, and vector databases to build intelligent automation, conversational AI, and enterprise knowledge retrieval systems.
-
-I am also experienced in **MLflow, FastAPI, REST APIs, Docker, CI/CD, AWS, Microsoft Azure, Google Cloud Platform (GCP), Kafka, and Power BI**, along with model monitoring and model performance optimization.
-
-I enjoy rapidly prototyping AI/ML solutions, translating customer and business requirements into technical solutions, and collaborating with cross-functional teams to deliver measurable business impact.
-
-## 🌐 Socials:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash-kondimoena-6340132b1/)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akashkondimoena@gmail.com)
-
-📞 **+1 331-328-8484**
-
-📍 **Chicago, IL, USA**
-
-# 💻 Tech Stack:
-
-## 🐍 Programming Languages & Data
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-
-## 🤖 Machine Learning
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge)
-![LightGBM](https://img.shields.io/badge/LightGBM-9ACD32?style=for-the-badge)
-
-![Regression](https://img.shields.io/badge/Regression-2E8B57?style=for-the-badge)
-![Classification](https://img.shields.io/badge/Classification-4169E1?style=for-the-badge)
-![Clustering](https://img.shields.io/badge/Clustering-6A5ACD?style=for-the-badge)
-![Feature Engineering](https://img.shields.io/badge/Feature_Engineering-008B8B?style=for-the-badge)
-![Statistical Modeling](https://img.shields.io/badge/Statistical_Modeling-4682B4?style=for-the-badge)
-![Model Training](https://img.shields.io/badge/Model_Training-FF8C00?style=for-the-badge)
-![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-4169E1?style=for-the-badge)
-
-## 🧠 Generative AI, LLMs & NLP
-
-![Transformers](https://img.shields.io/badge/Transformers-FFCC00?style=for-the-badge&logo=huggingface&logoColor=black)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-7B61FF?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-00A67E?style=for-the-badge)
-![Semantic Search](https://img.shields.io/badge/Semantic_Search-4169E1?style=for-the-badge)
-![Embeddings](https://img.shields.io/badge/Embeddings-6C63FF?style=for-the-badge)
-![Vector Databases](https://img.shields.io/badge/Vector_Databases-000000?style=for-the-badge)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge)
-
-## 🔌 APIs, Cloud & MLOps
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-00A86B?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
-![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-# 💼 Professional Experience
-
-## 🤖 AI/ML Engineer — Optum
-
-**📅 Nov 2025 – Present**
-
-- Build AI/ML solutions for **healthcare** applications, working with datasets of **150K+ records**.
-- Develop and evaluate models achieving an **85% F1 score**.
-- Deploy model capabilities through **FastAPI endpoints** and REST APIs for integration with downstream applications.
-- Apply LLMs, RAG, embeddings, and vector databases to healthcare knowledge retrieval and intelligent automation use cases.
-
-### 🛠️ Environment
-
-`Python` `SQL` `Pandas` `NumPy` `Scikit-learn` `TensorFlow` `PyTorch` `NLP/Transformers` `LLMs` `RAG` `LangChain` `Hugging Face` `FastAPI` `REST APIs` `Docker` `MLflow` `AWS` `Azure` `GCP`
+<p align="center"><strong>Open to AI/ML Engineer · ML Engineer · Data Scientist roles</strong></p>
 
 ---
 
-## 🤖 AI/ML Engineer — Chewy
+## About
 
-**📅 Jun 2024 – Oct 2025**
+AI/ML Engineer with **about 5 years of experience** building and deploying machine learning and Generative AI systems across **healthcare, e-commerce, and banking**. I work end to end — from data and feature engineering through model training and evaluation to production APIs — with a current focus on **LLM and RAG applications** grounded in enterprise knowledge.
 
-- Built AI/ML solutions for **e-commerce** applications, working with datasets of **500K+ records**.
-- Improved model performance by **15%** through experimentation, feature engineering, and model optimization.
-- Developed LLM-powered customer-support and knowledge retrieval capabilities using RAG, embeddings, and vector databases.
-- Deployed production-ready models and APIs using FastAPI, Docker, and CI/CD practices.
+At **Optum**, I build healthcare ML solutions on datasets of **150K+ records**, reaching an **85% F1 score**, and serve models through **FastAPI endpoints**. Previously at **Chewy**, I worked with **500K+ e-commerce records** and improved model performance by **15%**. At **Mphasis**, I built banking credit-risk models on **100K+ records** with Scikit-learn, FastAPI, and Docker.
 
-### 🛠️ Environment
+<div align="center">
 
-`Python` `SQL` `Pandas` `NumPy` `Scikit-learn` `TensorFlow` `PyTorch` `NLP/Transformers` `LLMs` `RAG` `LangChain` `Hugging Face` `FastAPI` `REST APIs` `Docker` `CI/CD` `MLflow` `Kafka` `AWS` `Azure` `GCP`
+| ~5 years | 85% F1 | 500K+ records | 15% improvement |
+| :---: | :---: | :---: | :---: |
+| AI/ML experience<br/>across 3 organizations | Healthcare model<br/>at Optum | E-commerce data<br/>at Chewy | Model performance<br/>gain at Chewy |
+
+</div>
 
 ---
 
-## 📊 Data Scientist — Mphasis
+## What I Build
 
-**📅 Jun 2021 – Nov 2023**
+| Area | What I do | Core tools |
+| --- | --- | --- |
+| **ML systems** | Classification, regression, and predictive models — feature engineering, training, evaluation, and optimization | Python · SQL · Scikit-learn · TensorFlow · PyTorch |
+| **LLM / RAG applications** | Retrieval-augmented assistants and knowledge search grounded in enterprise data | LLMs · RAG · LangChain · Hugging Face · embeddings · vector databases |
+| **NLP** | Transformer-based text understanding for support, search, and automation use cases | Transformers · NLP · semantic search |
+| **MLOps & APIs** | Production model serving, experiment tracking, and CI/CD delivery | FastAPI · REST APIs · Docker · MLflow · CI/CD · AWS · Azure · GCP |
 
-- Built data science and machine learning solutions for **banking credit risk**, working with datasets of **100K+ records**.
-- Developed predictive models using **Scikit-learn**, with feature engineering and model evaluation in Python and SQL.
-- Served models through **FastAPI** and packaged applications with **Docker**.
-- Communicated findings to stakeholders using dashboards and reporting, including **Power BI**.
+---
 
-### 🛠️ Environment
+## Experience
 
-`Python` `SQL` `Pandas` `NumPy` `Scikit-learn` `FastAPI` `REST APIs` `Docker` `Power BI` `AWS` `Azure` `GCP`
+| When | Role | Focus | Highlights |
+| --- | --- | --- | --- |
+| **Nov 2025 – Present** | **AI/ML Engineer — Optum** | Healthcare AI | 150K+ records · **85% F1** · FastAPI model endpoints |
+| **Jun 2024 – Oct 2025** | **AI/ML Engineer — Chewy** | E-commerce AI | 500K+ records · **15% model improvement** · LLM/RAG support tooling |
+| **Jun 2021 – Nov 2023** | **Data Scientist — Mphasis** | Banking credit risk | 100K+ records · Scikit-learn · FastAPI · Docker |
 
-# 🚀 Featured Projects
+---
 
-## LLM E-commerce Customer-Support Assistant
+## Featured Projects
 
-An LLM-powered assistant for e-commerce customer support, using retrieval-augmented generation, embeddings, and vector search to ground responses in relevant knowledge.
+### LLM E-commerce Customer-Support Assistant
 
-## Healthcare RAG / LLM Knowledge Assistant
+An LLM-powered assistant for e-commerce customer support. It uses retrieval-augmented generation with embeddings and vector search so responses are grounded in relevant support knowledge rather than generated from the model alone.
 
-A healthcare knowledge assistant using RAG and LLMs, with embeddings and vector databases to retrieve relevant information and support question answering.
+`LLMs` `RAG` `LangChain` `Embeddings` `Vector databases` `FastAPI`
 
-# 🎓 Education
+### Healthcare RAG / LLM Knowledge Assistant
 
-## Master of Business Administration (MBA)
+A healthcare knowledge assistant that combines RAG with LLMs to retrieve relevant information from embedded knowledge sources and support natural-language question answering.
 
-**Lewis University**  
-📍 Romeoville, IL, USA  
-📅 **Jan 2024 – May 2025**
+`LLMs` `RAG` `Hugging Face` `Transformers` `Embeddings` `Vector databases`
 
-# 📜 Certifications
+---
 
-### 🏆 AWS Certified Machine Learning Engineer – Associate
+## Tech Stack
 
-**Amazon Web Services (AWS)**
-
-# 🧠 Core Expertise
+**Languages & data**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Machine_Learning-2ea043?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Generative_AI-2ea043?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLMs-2ea043?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/NLP-2ea043?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-2ea043?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MLOps-2ea043?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Python-0A1628?style=for-the-badge&logo=python&logoColor=2DD4BF" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-0A1628?style=for-the-badge&logo=postgresql&logoColor=2DD4BF" alt="SQL" />
+  <img src="https://img.shields.io/badge/Pandas-0A1628?style=for-the-badge&logo=pandas&logoColor=2DD4BF" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-0A1628?style=for-the-badge&logo=numpy&logoColor=2DD4BF" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Kafka-0A1628?style=for-the-badge&logo=apachekafka&logoColor=2DD4BF" alt="Kafka" />
+  <img src="https://img.shields.io/badge/Power_BI-0A1628?style=for-the-badge" alt="Power BI" />
 </p>
 
-- Machine Learning
-- Deep Learning
-- Generative AI
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Natural Language Processing (NLP) / Transformers
-- Embeddings & Vector Databases
-- Predictive Analytics
-- MLOps
-- Model Monitoring
-- Cloud AI
-- Enterprise AI Integration
-
-# 📊 Professional Highlights
-
-| Metric | Details |
-|---|---|
-| 💼 Experience | **About 5 Years** |
-| 🏢 Organizations | **3** |
-| 🤖 Current Role | **AI/ML Engineer @ Optum** |
-| 🧠 Core Areas | **ML, GenAI, LLMs, RAG, NLP & MLOps** |
-| ☁️ Cloud Platforms | **AWS, Azure & GCP** |
-| 🎓 Education | **MBA — Lewis University** |
-| 📜 Certification | **AWS Certified Machine Learning Engineer – Associate** |
-| 📍 Location | **Chicago, IL** |
-
-# 🚀 Areas of Interest
-
-- Artificial Intelligence
-- Machine Learning
-- Generative AI
-- Large Language Models
-- NLP
-- Deep Learning
-- Retrieval-Augmented Generation
-- MLOps
-- Enterprise AI
-- Intelligent Automation
-
-# 💭 Dev Quote
+**Machine learning & deep learning**
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+  <img src="https://img.shields.io/badge/Scikit--learn-0A1628?style=for-the-badge&logo=scikit-learn&logoColor=2DD4BF" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/TensorFlow-0A1628?style=for-the-badge&logo=tensorflow&logoColor=2DD4BF" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/PyTorch-0A1628?style=for-the-badge&logo=pytorch&logoColor=2DD4BF" alt="PyTorch" />
+</p>
+
+**Generative AI & NLP**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LLMs-0F766E?style=for-the-badge" alt="LLMs" />
+  <img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/Transformers-0A1628?style=for-the-badge&logo=huggingface&logoColor=2DD4BF" alt="Transformers" />
+  <img src="https://img.shields.io/badge/LangChain-0A1628?style=for-the-badge&logo=langchain&logoColor=2DD4BF" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Hugging_Face-0A1628?style=for-the-badge&logo=huggingface&logoColor=2DD4BF" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Vector_DBs-0A1628?style=for-the-badge" alt="Vector databases" />
+</p>
+
+**MLOps, APIs & cloud**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-0A1628?style=for-the-badge&logo=fastapi&logoColor=2DD4BF" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Docker-0A1628?style=for-the-badge&logo=docker&logoColor=2DD4BF" alt="Docker" />
+  <img src="https://img.shields.io/badge/MLflow-0A1628?style=for-the-badge&logo=mlflow&logoColor=2DD4BF" alt="MLflow" />
+  <img src="https://img.shields.io/badge/CI%2FCD-0A1628?style=for-the-badge" alt="CI/CD" />
+  <img src="https://img.shields.io/badge/AWS-0A1628?style=for-the-badge" alt="AWS" />
+  <img src="https://img.shields.io/badge/Azure-0A1628?style=for-the-badge" alt="Azure" />
+  <img src="https://img.shields.io/badge/GCP-0A1628?style=for-the-badge&logo=googlecloud&logoColor=2DD4BF" alt="GCP" />
 </p>
 
 ---
 
+## Education & Certification
+
+| | |
+| --- | --- |
+| **MBA** | Lewis University · Jan 2024 – May 2025 |
+| **AWS Certified Machine Learning Engineer – Associate** | Amazon Web Services |
+
+---
+
+## GitHub Stats
+
 <p align="center">
-  <i>Building scalable AI, Machine Learning, and Generative AI solutions for real-world business problems.</i>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akashkondimoena&show_icons=true&hide_border=true&hide_rank=true&hide=stars,prs,issues,contribs&bg_color=0A1628&title_color=2DD4BF&icon_color=2DD4BF&text_color=E2E8F0" alt="Akash's GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=akashkondimoena&hide_border=true&background=0A1628&ring=2DD4BF&fire=14B8A6&currStreakLabel=2DD4BF&currStreakNum=E2E8F0&sideNums=E2E8F0&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub streak" />
+</p>
+
+---
+
+## Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/akash-kondimoena-6340132b1/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A1628?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:akashkondimoena@gmail.com"><img src="https://img.shields.io/badge/akashkondimoena%40gmail.com-0A1628?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="akashkondimoena@gmail.com" /></a>
+</p>
+
+<p align="center">Based in <strong>Chicago, IL</strong> · Open to <strong>AI/ML Engineer</strong>, <strong>ML Engineer</strong>, and <strong>Data Scientist</strong> roles.</p>
+
+<p align="center"><em>Building ML and LLM systems that ship — and hold up in production.</em></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,55:0F3B4D,100:0A1628&height=120&section=footer" alt="" width="100%" />
 </p>
