@@ -1,19 +1,42 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1628,55:0F3B4D,100:14B8A6&height=250&section=header&text=Akash%20Kondimoena&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%20%C2%B7%20%20LLMs%20%C2%B7%20RAG%20%C2%B7%20ML%20Systems&descSize=20&descAlignY=56&descColor=CCFBF1" alt="Akash Kondimoena — AI/ML Engineer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,55:0A1628,100:713F12&height=250&section=header&text=Akash%20Kondimoena&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%20%C2%B7%20%20LLMs%20%C2%B7%20RAG%20%C2%B7%20ML%20Systems&descSize=20&descAlignY=56&descColor=FDE68A" alt="Akash Kondimoena — AI/ML Engineer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0F766E&center=true&vCenter=true&width=760&height=40&lines=Building+LLM+%26+RAG+applications;Shipping+ML+systems+to+production;Healthcare+%C2%B7+E-commerce+%C2%B7+Banking+AI;AWS+Certified+Machine+Learning+Engineer" alt="Building LLM and RAG applications; shipping ML systems to production" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=22C55E&center=true&vCenter=true&width=760&height=40&lines=%24+building+LLM+%26+RAG+applications;%24+shipping+ML+systems+to+production;%24+healthcare+%C2%B7+e-commerce+%C2%B7+banking+AI;%24+aws+certified+machine+learning+engineer" alt="Building LLM and RAG applications; shipping ML systems to production" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/akash-kondimoena-6340132b1/"><img src="https://img.shields.io/badge/LinkedIn-0A1628?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn" /></a>
-  <a href="mailto:akashkondimoena@gmail.com"><img src="https://img.shields.io/badge/Email-0A1628?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Chicago%2C_IL-0A1628?style=for-the-badge&logo=googlemaps&logoColor=2DD4BF" alt="Chicago, IL" />
-  <img src="https://img.shields.io/badge/AWS_ML_Engineer_Associate-0F766E?style=for-the-badge" alt="AWS Certified Machine Learning Engineer – Associate" />
+  <a href="https://www.linkedin.com/in/akash-kondimoena-6340132b1/"><img src="https://img.shields.io/badge/LinkedIn-0A1628?style=for-the-badge&logo=linkedin&logoColor=FACC15" alt="LinkedIn" /></a>
+  <a href="mailto:akashkondimoena@gmail.com"><img src="https://img.shields.io/badge/Email-0A1628?style=for-the-badge&logo=gmail&logoColor=FACC15" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Chicago%2C_IL-0A1628?style=for-the-badge&logo=googlemaps&logoColor=FACC15" alt="Chicago, IL" />
+  <img src="https://img.shields.io/badge/AWS_ML_Engineer_Associate-F97316?style=for-the-badge" alt="AWS Certified Machine Learning Engineer – Associate" />
 </p>
 
-<p align="center"><strong>Open to AI/ML Engineer · ML Engineer · Data Scientist roles</strong></p>
+<p align="center"><strong>🟢 Open to AI/ML Engineer · ML Engineer · Data Scientist roles</strong></p>
+
+```text
+$ whoami
+akash-kondimoena — AI/ML Engineer @ Optum, Chicago, IL
+$ status
+online · building LLM/RAG & ML systems · open to new roles
+```
+
+---
+
+## 💬 Quick Intro
+
+> **🧑 Visitor:** Hey! Quick intro?
+>
+> **🤖 Akash:** AI/ML Engineer with about 5 years of experience across healthcare, e-commerce, and banking — currently at **Optum**, building healthcare ML and LLM/RAG systems.
+
+> **🧑 Visitor:** What do you build?
+>
+> **🤖 Akash:** Production ML systems and retrieval-augmented LLM applications — from feature engineering and model training to FastAPI endpoints, Docker, and CI/CD.
+
+> **🧑 Visitor:** Proof it works?
+>
+> **🤖 Akash:** **85% F1** on healthcare models (150K+ records) at Optum, **15% model improvement** on 500K+ e-commerce records at Chewy, and credit-risk models on 100K+ records at Mphasis.
 
 ---
 
@@ -75,43 +98,43 @@ A healthcare knowledge assistant that combines RAG with LLMs to retrieve relevan
 **Languages & data**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-0A1628?style=for-the-badge&logo=python&logoColor=2DD4BF" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-0A1628?style=for-the-badge&logo=postgresql&logoColor=2DD4BF" alt="SQL" />
-  <img src="https://img.shields.io/badge/Pandas-0A1628?style=for-the-badge&logo=pandas&logoColor=2DD4BF" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-0A1628?style=for-the-badge&logo=numpy&logoColor=2DD4BF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Kafka-0A1628?style=for-the-badge&logo=apachekafka&logoColor=2DD4BF" alt="Kafka" />
+  <img src="https://img.shields.io/badge/Python-0A1628?style=for-the-badge&logo=python&logoColor=FACC15" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-0A1628?style=for-the-badge&logo=postgresql&logoColor=FACC15" alt="SQL" />
+  <img src="https://img.shields.io/badge/Pandas-0A1628?style=for-the-badge&logo=pandas&logoColor=FACC15" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-0A1628?style=for-the-badge&logo=numpy&logoColor=FACC15" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Kafka-0A1628?style=for-the-badge&logo=apachekafka&logoColor=FACC15" alt="Kafka" />
   <img src="https://img.shields.io/badge/Power_BI-0A1628?style=for-the-badge" alt="Power BI" />
 </p>
 
 **Machine learning & deep learning**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Scikit--learn-0A1628?style=for-the-badge&logo=scikit-learn&logoColor=2DD4BF" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/TensorFlow-0A1628?style=for-the-badge&logo=tensorflow&logoColor=2DD4BF" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/PyTorch-0A1628?style=for-the-badge&logo=pytorch&logoColor=2DD4BF" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Scikit--learn-0A1628?style=for-the-badge&logo=scikit-learn&logoColor=FACC15" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/TensorFlow-0A1628?style=for-the-badge&logo=tensorflow&logoColor=FACC15" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/PyTorch-0A1628?style=for-the-badge&logo=pytorch&logoColor=FACC15" alt="PyTorch" />
 </p>
 
 **Generative AI & NLP**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LLMs-0F766E?style=for-the-badge" alt="LLMs" />
-  <img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge" alt="RAG" />
-  <img src="https://img.shields.io/badge/Transformers-0A1628?style=for-the-badge&logo=huggingface&logoColor=2DD4BF" alt="Transformers" />
-  <img src="https://img.shields.io/badge/LangChain-0A1628?style=for-the-badge&logo=langchain&logoColor=2DD4BF" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Hugging_Face-0A1628?style=for-the-badge&logo=huggingface&logoColor=2DD4BF" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/LLMs-F97316?style=for-the-badge" alt="LLMs" />
+  <img src="https://img.shields.io/badge/RAG-F97316?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/Transformers-0A1628?style=for-the-badge&logo=huggingface&logoColor=FACC15" alt="Transformers" />
+  <img src="https://img.shields.io/badge/LangChain-0A1628?style=for-the-badge&logo=langchain&logoColor=FACC15" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Hugging_Face-0A1628?style=for-the-badge&logo=huggingface&logoColor=FACC15" alt="Hugging Face" />
   <img src="https://img.shields.io/badge/Vector_DBs-0A1628?style=for-the-badge" alt="Vector databases" />
 </p>
 
 **MLOps, APIs & cloud**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FastAPI-0A1628?style=for-the-badge&logo=fastapi&logoColor=2DD4BF" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Docker-0A1628?style=for-the-badge&logo=docker&logoColor=2DD4BF" alt="Docker" />
-  <img src="https://img.shields.io/badge/MLflow-0A1628?style=for-the-badge&logo=mlflow&logoColor=2DD4BF" alt="MLflow" />
+  <img src="https://img.shields.io/badge/FastAPI-0A1628?style=for-the-badge&logo=fastapi&logoColor=FACC15" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Docker-0A1628?style=for-the-badge&logo=docker&logoColor=FACC15" alt="Docker" />
+  <img src="https://img.shields.io/badge/MLflow-0A1628?style=for-the-badge&logo=mlflow&logoColor=FACC15" alt="MLflow" />
   <img src="https://img.shields.io/badge/CI%2FCD-0A1628?style=for-the-badge" alt="CI/CD" />
   <img src="https://img.shields.io/badge/AWS-0A1628?style=for-the-badge" alt="AWS" />
   <img src="https://img.shields.io/badge/Azure-0A1628?style=for-the-badge" alt="Azure" />
-  <img src="https://img.shields.io/badge/GCP-0A1628?style=for-the-badge&logo=googlecloud&logoColor=2DD4BF" alt="GCP" />
+  <img src="https://img.shields.io/badge/GCP-0A1628?style=for-the-badge&logo=googlecloud&logoColor=FACC15" alt="GCP" />
 </p>
 
 ---
@@ -128,17 +151,18 @@ A healthcare knowledge assistant that combines RAG with LLMs to retrieve relevan
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akashkondimoena&show_icons=true&hide_border=true&hide_rank=true&hide=stars,prs,issues,contribs&bg_color=0A1628&title_color=2DD4BF&icon_color=2DD4BF&text_color=E2E8F0" alt="Akash's GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=akashkondimoena&hide_border=true&background=0A1628&ring=2DD4BF&fire=14B8A6&currStreakLabel=2DD4BF&currStreakNum=E2E8F0&sideNums=E2E8F0&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akashkondimoena&show_icons=true&hide_border=true&hide_rank=true&hide=stars,prs,issues,contribs&bg_color=0A1628&title_color=FACC15&icon_color=22C55E&text_color=E2E8F0" alt="Akash's GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=akashkondimoena&hide_border=true&background=0A1628&ring=FACC15&fire=F97316&currStreakLabel=FACC15&currStreakNum=E2E8F0&sideNums=E2E8F0&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub streak" />
 </p>
+
 
 ---
 
 ## Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/akash-kondimoena-6340132b1/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A1628?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:akashkondimoena@gmail.com"><img src="https://img.shields.io/badge/akashkondimoena%40gmail.com-0A1628?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="akashkondimoena@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/akash-kondimoena-6340132b1/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A1628?style=for-the-badge&logo=linkedin&logoColor=FACC15" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:akashkondimoena@gmail.com"><img src="https://img.shields.io/badge/akashkondimoena%40gmail.com-0A1628?style=for-the-badge&logo=gmail&logoColor=FACC15" alt="akashkondimoena@gmail.com" /></a>
 </p>
 
 <p align="center">Based in <strong>Chicago, IL</strong> · Open to <strong>AI/ML Engineer</strong>, <strong>ML Engineer</strong>, and <strong>Data Scientist</strong> roles.</p>
@@ -146,5 +170,5 @@ A healthcare knowledge assistant that combines RAG with LLMs to retrieve relevan
 <p align="center"><em>Building ML and LLM systems that ship — and hold up in production.</em></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,55:0F3B4D,100:0A1628&height=120&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:713F12,55:0A1628,100:050B18&height=120&section=footer" alt="" width="100%" />
 </p>
