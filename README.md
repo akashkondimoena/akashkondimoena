@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A1628&height=250&section=header&text=Akash%20Kondimoena&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=AI%2FML%20Engineer%20%20%C2%B7%20%20LLMs%20%C2%B7%20RAG%20%C2%B7%20ML%20Systems&descSize=20&descAlignY=56&descColor=FDE68A" alt="Akash Kondimoena — AI/ML Engineer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A1628&height=250&section=header&text=Akash%20Kondimoena&fontSize=54&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=AI%2FML%20Engineer%20%20%C2%B7%20%20LLMs%20%C2%B7%20RAG%20%C2%B7%20ML%20Systems&descSize=20&descAlignY=56&descColor=FDE68A" alt="Akash Kondimoena — AI/ML Engineer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=22C55E&center=true&vCenter=true&width=760&height=40&lines=%24+building+LLM+%26+RAG+applications;%24+shipping+ML+systems+to+production;%24+healthcare+%C2%B7+e-commerce+%C2%B7+banking+AI;%24+aws+certified+machine+learning+engineer" alt="Building LLM and RAG applications; shipping ML systems to production" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&color=FACC15&center=true&vCenter=true&width=760&height=44&lines=AI%2FML+Engineer+%40+Optum;LLMs+%C2%B7+RAG+%C2%B7+ML+Systems;Healthcare+%C2%B7+E-commerce+%C2%B7+Banking+AI;AWS+Certified+ML+Engineer+%E2%80%93+Associate" alt="AI/ML Engineer at Optum; LLMs, RAG, ML systems" />
 </p>
 
 <p align="center">
@@ -11,6 +11,10 @@
   <a href="mailto:akashkondimoena@gmail.com"><img src="https://img.shields.io/badge/Email-0A1628?style=for-the-badge&logo=gmail&logoColor=FACC15" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Chicago%2C_IL-0A1628?style=for-the-badge&logo=googlemaps&logoColor=FACC15" alt="Chicago, IL" />
   <img src="https://img.shields.io/badge/AWS_ML_Engineer_Associate-F97316?style=for-the-badge" alt="AWS Certified Machine Learning Engineer – Associate" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=akashkondimoena&label=Profile%20views&color=FACC15&style=flat" alt="Profile views" />
 </p>
 
 <p align="center"><strong>🟢 Open to AI/ML Engineer · ML Engineer · Data Scientist roles</strong></p>
@@ -95,6 +99,10 @@ A healthcare knowledge assistant that combines RAG with LLMs to retrieve relevan
 
 ## Tech Stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,postgres,tensorflow,pytorch,fastapi,docker,aws,azure,gcp,kafka,git,github&theme=dark&perline=12" alt="Tech stack icons" />
+</p>
+
 **Languages & data**
 
 <p align="center">
@@ -155,6 +163,14 @@ A healthcare knowledge assistant that combines RAG with LLMs to retrieve relevan
   <img height="165" src="https://streak-stats.demolab.com?user=akashkondimoena&hide_border=true&background=0A1628&ring=FACC15&fire=F97316&currStreakLabel=FACC15&currStreakNum=E2E8F0&sideNums=E2E8F0&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub streak" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akashkondimoena/akashkondimoena/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akashkondimoena/akashkondimoena/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/akashkondimoena/akashkondimoena/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 ---
 
 ## Connect
@@ -169,5 +185,5 @@ A healthcare knowledge assistant that combines RAG with LLMs to retrieve relevan
 <p align="center"><em>Building ML and LLM systems that ship — and hold up in production.</em></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A1628&height=120&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0A1628&height=120&section=footer&animation=twinkling" alt="" width="100%" />
 </p>
